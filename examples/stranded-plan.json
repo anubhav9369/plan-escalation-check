@@ -1,0 +1,1 @@
+{"plan_id":"publish-and-hope","steps":[{"actor":"agent","id":"draft-post","risk":"low"},{"actor":"agent","escalation":{"ack_timeout_minutes":240,"channel":"carrier-pigeon","fallback_owner":"agent","owner":"agent","severity":"low"},"id":"publish-post","irreversible":true,"risk":"high"},{"actor":"agent","id":"notify-customers","risk":"medium"}]}
